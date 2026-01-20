@@ -39,5 +39,5 @@ Frontend Setup:
 - npm run dev
 
 
-TAnd that's it! You will be provided with a localhost link, such as:
+And that's it! You will be provided with a localhost link, such as:
 http://localhost:5173
